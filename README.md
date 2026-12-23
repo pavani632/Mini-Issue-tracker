@@ -7,7 +7,7 @@ A simple full-stack web application that allows users to create, view, filter, u
 **Frontend**
 - React.js
 - CSS
-- Axios
+
 
 **Backend**
 - Node.js
