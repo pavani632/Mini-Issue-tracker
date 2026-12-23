@@ -10,11 +10,13 @@ Technologies Used
 React.js
 
 CSS
+
 **Backend**
 
 Node.js
 
 Express.js
+
 **Database**
 
 MongoDB
