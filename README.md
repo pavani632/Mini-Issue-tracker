@@ -31,7 +31,7 @@ ChatGPT was used as an AI assistance tool during development for:
 
  I would like to improve the application by adding:
 
-1. **Search functionality:** Search issues by title with debounce.
+1. **Search functionality:** Search issues by title.
 2. **Pagination:** Display issues across multiple pages.
 3. **User authentication:** Allow users to register and log in securely.
 4. **API testing:** Add automated tests for backend endpoints.
